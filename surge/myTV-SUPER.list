@@ -11,15 +11,3 @@ DOMAIN,tvbcomeservicebus1.servicebus.windows.net
 DOMAIN,tvb-mytvsuper.servicebus.windows.net
 
 
-DOMAIN-KEYWORD,iptv.yang
-DOMAIN,cdn6.cc.cd
-DOMAIN-SUFFIX,hidns.vip
-DOMAIN-SUFFIX,ofiii.com
-DOMAIN-SUFFIX,qd.je
-DOMAIN-SUFFIX,indevs.in
-DOMAIN,cdn3.indevs.in
-IP-CIDR,58.99.33.0/24
-
-DOMAIN-SUFFIX,898757.xyz
-DOMAIN-SUFFIX,8plus.eu.org
-
