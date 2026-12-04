@@ -475,6 +475,7 @@ DOMAIN-SUFFIX,msn.com
 DOMAIN-SUFFIX,skype.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-KEYWORD,microsoft
 
 
 #Podcast
@@ -482,6 +483,8 @@ DOMAIN-SUFFIX,megaphone.fm
 DOMAIN-SUFFIX,autonavi.com
 DOMAIN-SUFFIX,podtrac.com
 DOMAIN-SUFFIX,chrt.fm
+
+#其他
 DOMAIN-SUFFIX,xmcdn.com
 DOMAIN-SUFFIX,flowercloud.net
 DOMAIN-SUFFIX,docker.com
@@ -489,7 +492,8 @@ DOMAIN-KEYWORD,rex
 DOMAIN-SUFFIX,tmdb.org
 DOMAIN-SUFFIX,imdb.com
 DOMAIN-SUFFIX,media-imdb.com
-
-
-
+DOMAIN-SUFFIX,z-lib.gl
+DOMAIN-SUFFIX,shazam.com
+DOMAIN-KEYWORD,Adobe
+DOMAIN-KEYWORD,dest2k
 
