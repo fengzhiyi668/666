@@ -5,7 +5,7 @@ DOMAIN-SUFFIX,taiwanmedia.org
 DOMAIN-SUFFIX,fetnet.net
 DOMAIN-SUFFIX,onead.com.tw
 DOMAIN-SUFFIX,litv.tv
-#DOMAIN-SUFFIX,hinet.net
+DOMAIN-SUFFIX,hinet.net
 DOMAIN-SUFFIX,4gtv.tv
 DOMAIN-SUFFIX,onevision.com.tw
 
@@ -24,3 +24,9 @@ DOMAIN-SUFFIX,gamer.com.tw
 DOMAIN,gamer-cds.cdn.hinet.net
 DOMAIN,gamer2-cds.cdn.hinet.net
 DOMAIN,bahamut.akamaized.net
+
+#ofiii
+DOMAIN-SUFFIX,ofiii.com
+
+
+
