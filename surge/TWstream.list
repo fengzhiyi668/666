@@ -11,6 +11,8 @@ DOMAIN-SUFFIX,4gtv.tv
 DOMAIN-SUFFIX,onevision.com.tw
 DOMAIN-SUFFIX,ofiii.com
 DOMAIN-SUFFIX,cdn.hinet.net
+DOMAIN-SUFFIX,4gtv.passwd.bond
+
 
 # > KKTV
 USER-AGENT,KKTV*
