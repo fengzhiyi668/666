@@ -1,7 +1,7 @@
 DOMAIN,cdn3.indevs.in
 IP-CIDR,46.38.157.125/32,no-resolve
 DOMAIN-SUFFIX,starhubgo.com
-DOMAIN-SUFFIX,filegear-sg.me
+#DOMAIN-SUFFIX,filegear-sg.me
 
 DOMAIN-KEYWORD,iptv.yang
 DOMAIN,cdn6.cc.cd
